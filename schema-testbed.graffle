@@ -261,7 +261,7 @@
 		</dict>
 		<dict>
 			<key>Bounds</key>
-			<string>{{96.325867, 80.413536}, {87.333557, 16.999985}}</string>
+			<string>{{92.457428, 77.166679}, {87.333557, 16.999985}}</string>
 			<key>Class</key>
 			<string>ShapedGraphic</string>
 			<key>FontInfo</key>
@@ -350,7 +350,7 @@
 			<key>Points</key>
 			<array>
 				<string>{507.72717, 154.2632}</string>
-				<string>{273.56467, 88.913528}</string>
+				<string>{274.45752, 85.666672}</string>
 			</array>
 			<key>Style</key>
 			<dict>
@@ -399,8 +399,9 @@
 			<key>Points</key>
 			<array>
 				<string>{275.38525, 153.13255}</string>
-				<string>{-10.000083, 88.913528}</string>
-				<string>{-10.00008, 89.664627}</string>
+				<string>{9.666667, 85.666672}</string>
+				<string>{20.164185, 85.666664}</string>
+				<string>{1.6665869, 86.331299}</string>
 			</array>
 			<key>Style</key>
 			<dict>
@@ -1770,7 +1771,7 @@ Nova-novncp.}</string>
 		</dict>
 		<dict>
 			<key>Bounds</key>
-			<string>{{110.95412, 174.36871}, {103.21716, 49}}</string>
+			<string>{{110.9541, 184.6701}, {109.48627, 36}}</string>
 			<key>Class</key>
 			<string>ShapedGraphic</string>
 			<key>FitText</key>
@@ -1951,6 +1952,15 @@ Glance-registry}</string>
 				</dict>
 				<key>stroke</key>
 				<dict>
+					<key>Color</key>
+					<dict>
+						<key>b</key>
+						<string>1</string>
+						<key>g</key>
+						<string>1</string>
+						<key>r</key>
+						<string>1</string>
+					</dict>
 					<key>Pattern</key>
 					<integer>2</integer>
 				</dict>
@@ -2051,7 +2061,7 @@ Glance-registry}</string>
 	<key>MasterSheets</key>
 	<array/>
 	<key>ModificationDate</key>
-	<string>2015-10-27 13:35:42 +0000</string>
+	<string>2015-10-27 13:43:31 +0000</string>
 	<key>Modifier</key>
 	<string>Marco Saletta</string>
 	<key>NotesVisible</key>
@@ -2141,7 +2151,7 @@ Glance-registry}</string>
 		<key>SidebarWidth</key>
 		<integer>120</integer>
 		<key>VisibleRegion</key>
-		<string>{{-62, -3}, {896, 565.33331}}</string>
+		<string>{{-56, -3}, {896, 565.33331}}</string>
 		<key>Zoom</key>
 		<real>1.5</real>
 		<key>ZoomValues</key>
