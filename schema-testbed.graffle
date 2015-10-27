@@ -51,7 +51,7 @@
 	<array>
 		<dict>
 			<key>Bounds</key>
-			<string>{{487.33337, 108.67021}, {102.5, 25.666672}}</string>
+			<string>{{516.48022, 117.83656}, {112.15292, 28.91909}}</string>
 			<key>Class</key>
 			<string>ShapedGraphic</string>
 			<key>ID</key>
@@ -81,12 +81,12 @@
 {\colortbl;\red255\green255\blue255;}
 \pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\pardirnatural\qc
 
-\f0\fs20 \cf0 Interface on Pub. network but not IP}</string>
+\f0\fs20 \cf0 Interface on Pub. network but no IP}</string>
 			</dict>
 		</dict>
 		<dict>
 			<key>Bounds</key>
-			<string>{{215.41647, 127.67019}, {44, 6.666687}}</string>
+			<string>{{218.95578, 139.2442}, {48.143684, 7.5114746}}</string>
 			<key>Class</key>
 			<string>ShapedGraphic</string>
 			<key>ID</key>
@@ -121,7 +121,7 @@
 		</dict>
 		<dict>
 			<key>Bounds</key>
-			<string>{{315.24988, 398.16806}, {44, 6.666687}}</string>
+			<string>{{328.19104, 444.01892}, {48.143684, 7.5114746}}</string>
 			<key>Class</key>
 			<string>ShapedGraphic</string>
 			<key>ID</key>
@@ -156,7 +156,7 @@
 		</dict>
 		<dict>
 			<key>Bounds</key>
-			<string>{{391.5, 398.16806}, {44, 6.666687}}</string>
+			<string>{{411.62201, 444.01892}, {48.143684, 7.5114746}}</string>
 			<key>Class</key>
 			<string>ShapedGraphic</string>
 			<key>ID</key>
@@ -191,7 +191,7 @@
 		</dict>
 		<dict>
 			<key>Bounds</key>
-			<string>{{391.5, 227.99908}, {44, 6.666687}}</string>
+			<string>{{411.62201, 252.2865}, {48.143684, 7.5114746}}</string>
 			<key>Class</key>
 			<string>ShapedGraphic</string>
 			<key>ID</key>
@@ -226,7 +226,7 @@
 		</dict>
 		<dict>
 			<key>Bounds</key>
-			<string>{{312.66656, 181.33351}, {44, 6.666687}}</string>
+			<string>{{325.36444, 199.70758}, {48.143684, 7.5114746}}</string>
 			<key>Class</key>
 			<string>ShapedGraphic</string>
 			<key>ID</key>
@@ -261,7 +261,7 @@
 		</dict>
 		<dict>
 			<key>Bounds</key>
-			<string>{{84.244598, 74.500008}, {87.333557, 16.999985}}</string>
+			<string>{{96.325867, 80.413536}, {87.333557, 16.999985}}</string>
 			<key>Class</key>
 			<string>ShapedGraphic</string>
 			<key>FontInfo</key>
@@ -349,8 +349,8 @@
 			<real>-1</real>
 			<key>Points</key>
 			<array>
-				<string>{479.33337, 141}</string>
-				<string>{259.11639, 83}</string>
+				<string>{507.72717, 154.2632}</string>
+				<string>{273.56467, 88.913528}</string>
 			</array>
 			<key>Style</key>
 			<dict>
@@ -388,13 +388,6 @@
 		<dict>
 			<key>Class</key>
 			<string>LineGraphic</string>
-			<key>Head</key>
-			<dict>
-				<key>ID</key>
-				<integer>55</integer>
-				<key>Info</key>
-				<integer>2</integer>
-			</dict>
 			<key>ID</key>
 			<integer>62</integer>
 			<key>OrthogonalBarAutomatic</key>
@@ -402,12 +395,12 @@
 			<key>OrthogonalBarPoint</key>
 			<string>{0, 0}</string>
 			<key>OrthogonalBarPosition</key>
-			<real>23.998268127441406</real>
+			<real>-1</real>
 			<key>Points</key>
 			<array>
-				<string>{266.98914, 139.99654}</string>
-				<string>{6.1666536, 83}</string>
-				<string>{6.1666565, 74.672165}</string>
+				<string>{275.38525, 153.13255}</string>
+				<string>{-10.000083, 88.913528}</string>
+				<string>{-10.00008, 89.664627}</string>
 			</array>
 			<key>Style</key>
 			<dict>
@@ -444,7 +437,7 @@
 		</dict>
 		<dict>
 			<key>Bounds</key>
-			<string>{{329.33325, 304.81384}, {87.333557, 16.999985}}</string>
+			<string>{{348.34042, 338.98309}, {87.333557, 16.999985}}</string>
 			<key>Class</key>
 			<string>ShapedGraphic</string>
 			<key>FontInfo</key>
@@ -528,8 +521,8 @@
 			<integer>57</integer>
 			<key>Points</key>
 			<array>
-				<string>{266.98914, 139.99654}</string>
-				<string>{266.66666, 182.99998}</string>
+				<string>{275.38525, 153.13255}</string>
+				<string>{275.03244, 201.58525}</string>
 			</array>
 			<key>Style</key>
 			<dict>
@@ -580,8 +573,8 @@
 			<real>-1</real>
 			<key>Points</key>
 			<array>
-				<string>{372.33334, 215.99995}</string>
-				<string>{309.83331, 407.66669}</string>
+				<string>{391.34052, 238.0659}</string>
+				<string>{322.21722, 454.72113}</string>
 			</array>
 			<key>Style</key>
 			<dict>
@@ -632,8 +625,8 @@
 			<real>-1</real>
 			<key>Points</key>
 			<array>
-				<string>{372.33334, 216.9158}</string>
-				<string>{438.83435, 408.33331}</string>
+				<string>{391.34052, 239.07567}</string>
+				<string>{463.46124, 455.47241}</string>
 			</array>
 			<key>Style</key>
 			<dict>
@@ -681,11 +674,11 @@
 			<key>OrthogonalBarPoint</key>
 			<string>{0, 0}</string>
 			<key>OrthogonalBarPosition</key>
-			<real>58.333358764648438</real>
+			<real>64.674575805664062</real>
 			<key>Points</key>
 			<array>
-				<string>{305.33334, 192.33333}</string>
-				<string>{440.00006, 238.99998}</string>
+				<string>{317.34052, 212.10129}</string>
+				<string>{464.68967, 264.68149}</string>
 			</array>
 			<key>Style</key>
 			<dict>
@@ -720,13 +713,16 @@
 		</dict>
 		<dict>
 			<key>Bounds</key>
-			<string>{{227.99969, 181.3334}, {78.000183, 21}}</string>
+			<string>{{232.72404, 199.70749}, {85.345795, 23.661068}}</string>
 			<key>Class</key>
 			<string>ShapedGraphic</string>
-			<key>FitText</key>
-			<string>Vertical</string>
-			<key>Flow</key>
-			<string>Resize</string>
+			<key>FontInfo</key>
+			<dict>
+				<key>Font</key>
+				<string>Helvetica</string>
+				<key>Size</key>
+				<real>11</real>
+			</dict>
 			<key>ID</key>
 			<integer>37</integer>
 			<key>Magnets</key>
@@ -759,18 +755,25 @@
 {\colortbl;\red255\green255\blue255;\red223\green216\blue209;}
 \pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\pardirnatural\qc
 
-\f0\fs18 \cf2 Firewall}</string>
+\f0\fs22 \cf2 Firewall}</string>
 			</dict>
 		</dict>
 		<dict>
 			<key>Bounds</key>
-			<string>{{600.6665, 417.33884}, {87.333557, 43}}</string>
+			<string>{{626.25684, 464.68243}, {112.15293, 49}}</string>
 			<key>Class</key>
 			<string>ShapedGraphic</string>
 			<key>FitText</key>
 			<string>Vertical</string>
 			<key>Flow</key>
 			<string>Resize</string>
+			<key>FontInfo</key>
+			<dict>
+				<key>Font</key>
+				<string>Helvetica</string>
+				<key>Size</key>
+				<real>9</real>
+			</dict>
 			<key>ID</key>
 			<integer>36</integer>
 			<key>Shape</key>
@@ -800,20 +803,23 @@
 {\colortbl;\red255\green255\blue255;\red223\green216\blue209;}
 \pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\pardirnatural
 
-\f0\fs18 \cf2 Swift-account \
+\f0\fs22 \cf2 Swift-account \
 Swift-container\
 Swift-proxy}</string>
 			</dict>
 		</dict>
 		<dict>
 			<key>Bounds</key>
-			<string>{{460.50171, 379.66812}, {68.999992, 21}}</string>
+			<string>{{483.83939, 429.37177}, {82.063187, 23.661068}}</string>
 			<key>Class</key>
 			<string>ShapedGraphic</string>
-			<key>FitText</key>
-			<string>Vertical</string>
-			<key>Flow</key>
-			<string>Resize</string>
+			<key>FontInfo</key>
+			<dict>
+				<key>Font</key>
+				<string>Helvetica</string>
+				<key>Size</key>
+				<real>9</real>
+			</dict>
 			<key>ID</key>
 			<integer>34</integer>
 			<key>Shape</key>
@@ -841,18 +847,25 @@ Swift-proxy}</string>
 {\colortbl;\red255\green255\blue255;\red223\green216\blue209;}
 \pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\pardirnatural\qc
 
-\f0\fs18 \cf2 Ceph-osd}</string>
+\f0\fs22 \cf2 Ceph-osd}</string>
 			</dict>
 		</dict>
 		<dict>
 			<key>Bounds</key>
-			<string>{{589.24982, 379.66812}, {110.16681, 32}}</string>
+			<string>{{617.20575, 417.00534}, {130.25514, 36}}</string>
 			<key>Class</key>
 			<string>ShapedGraphic</string>
 			<key>FitText</key>
 			<string>Vertical</string>
 			<key>Flow</key>
 			<string>Resize</string>
+			<key>FontInfo</key>
+			<dict>
+				<key>Font</key>
+				<string>Helvetica</string>
+				<key>Size</key>
+				<real>9</real>
+			</dict>
 			<key>ID</key>
 			<integer>33</integer>
 			<key>Shape</key>
@@ -880,18 +893,25 @@ Swift-proxy}</string>
 {\colortbl;\red255\green255\blue255;\red46\green45\blue43;}
 \pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\pardirnatural\qc
 
-\f0\fs18 \cf2 Neutron-plugin-openvswitch-agent}</string>
+\f0\fs22 \cf2 Neutron-plugin-openvswitch-agent}</string>
 			</dict>
 		</dict>
 		<dict>
 			<key>Bounds</key>
-			<string>{{451.33493, 428.33884}, {87.333557, 21}}</string>
+			<string>{{473.26251, 478.01297}, {103.21716, 23}}</string>
 			<key>Class</key>
 			<string>ShapedGraphic</string>
 			<key>FitText</key>
 			<string>Vertical</string>
 			<key>Flow</key>
 			<string>Resize</string>
+			<key>FontInfo</key>
+			<dict>
+				<key>Font</key>
+				<string>Helvetica</string>
+				<key>Size</key>
+				<real>9</real>
+			</dict>
 			<key>ID</key>
 			<integer>32</integer>
 			<key>Shape</key>
@@ -919,12 +939,12 @@ Swift-proxy}</string>
 {\colortbl;\red255\green255\blue255;\red223\green216\blue209;}
 \pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\pardirnatural\qc
 
-\f0\fs18 \cf2 Nova-compute}</string>
+\f0\fs22 \cf2 Nova-compute}</string>
 			</dict>
 		</dict>
 		<dict>
 			<key>Bounds</key>
-			<string>{{439.33435, 342.33606}, {284, 125.99728}}</string>
+			<string>{{463.96127, 381.11212}, {310.74554, 141.96335}}</string>
 			<key>Class</key>
 			<string>ShapedGraphic</string>
 			<key>ID</key>
@@ -952,13 +972,16 @@ Swift-proxy}</string>
 		</dict>
 		<dict>
 			<key>Bounds</key>
-			<string>{{182.16644, 423.33322}, {102.5, 21}}</string>
+			<string>{{182.57448, 477.3519}, {112.15292, 23.661068}}</string>
 			<key>Class</key>
 			<string>ShapedGraphic</string>
-			<key>FitText</key>
-			<string>Vertical</string>
-			<key>Flow</key>
-			<string>Resize</string>
+			<key>FontInfo</key>
+			<dict>
+				<key>Font</key>
+				<string>Helvetica</string>
+				<key>Size</key>
+				<real>9</real>
+			</dict>
 			<key>ID</key>
 			<integer>30</integer>
 			<key>Shape</key>
@@ -986,18 +1009,25 @@ Swift-proxy}</string>
 {\colortbl;\red255\green255\blue255;\red223\green216\blue209;}
 \pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\pardirnatural\qc
 
-\f0\fs18 \cf2 Cinder-volume}</string>
+\f0\fs22 \cf2 Cinder-volume}</string>
 			</dict>
 		</dict>
 		<dict>
 			<key>Bounds</key>
-			<string>{{47.166615, 385.16812}, {68.999992, 21}}</string>
+			<string>{{34.861012, 429.37177}, {75.49807, 23}}</string>
 			<key>Class</key>
 			<string>ShapedGraphic</string>
 			<key>FitText</key>
 			<string>Vertical</string>
 			<key>Flow</key>
 			<string>Resize</string>
+			<key>FontInfo</key>
+			<dict>
+				<key>Font</key>
+				<string>Helvetica</string>
+				<key>Size</key>
+				<real>9</real>
+			</dict>
 			<key>ID</key>
 			<integer>29</integer>
 			<key>Shape</key>
@@ -1025,18 +1055,25 @@ Swift-proxy}</string>
 {\colortbl;\red255\green255\blue255;\red223\green216\blue209;}
 \pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\pardirnatural\qc
 
-\f0\fs18 \cf2 Ceph-osd}</string>
+\f0\fs22 \cf2 Ceph-osd}</string>
 			</dict>
 		</dict>
 		<dict>
 			<key>Bounds</key>
-			<string>{{178.33304, 379.66812}, {110.16681, 32}}</string>
+			<string>{{173.52338, 423.1748}, {130.25514, 36}}</string>
 			<key>Class</key>
 			<string>ShapedGraphic</string>
 			<key>FitText</key>
 			<string>Vertical</string>
 			<key>Flow</key>
 			<string>Resize</string>
+			<key>FontInfo</key>
+			<dict>
+				<key>Font</key>
+				<string>Helvetica</string>
+				<key>Size</key>
+				<real>9</real>
+			</dict>
 			<key>ID</key>
 			<integer>28</integer>
 			<key>Shape</key>
@@ -1064,18 +1101,25 @@ Swift-proxy}</string>
 {\colortbl;\red255\green255\blue255;\red46\green45\blue43;}
 \pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\pardirnatural\qc
 
-\f0\fs18 \cf2 Neutron-plugin-openvswitch-agent}</string>
+\f0\fs22 \cf2 Neutron-plugin-openvswitch-agent}</string>
 			</dict>
 		</dict>
 		<dict>
 			<key>Bounds</key>
-			<string>{{37.999828, 428.33884}, {87.333557, 21}}</string>
+			<string>{{21.001469, 478.01297}, {103.21716, 23}}</string>
 			<key>Class</key>
 			<string>ShapedGraphic</string>
 			<key>FitText</key>
 			<string>Vertical</string>
 			<key>Flow</key>
 			<string>Resize</string>
+			<key>FontInfo</key>
+			<dict>
+				<key>Font</key>
+				<string>Helvetica</string>
+				<key>Size</key>
+				<real>9</real>
+			</dict>
 			<key>ID</key>
 			<integer>27</integer>
 			<key>Shape</key>
@@ -1103,18 +1147,25 @@ Swift-proxy}</string>
 {\colortbl;\red255\green255\blue255;\red223\green216\blue209;}
 \pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\pardirnatural\qc
 
-\f0\fs18 \cf2 Nova-compute}</string>
+\f0\fs22 \cf2 Nova-compute}</string>
 			</dict>
 		</dict>
 		<dict>
 			<key>Bounds</key>
-			<string>{{229.49976, 227.99908}, {75.000061, 43}}</string>
+			<string>{{229.09497, 235.90559}, {88.974854, 49}}</string>
 			<key>Class</key>
 			<string>ShapedGraphic</string>
 			<key>FitText</key>
 			<string>Vertical</string>
 			<key>Flow</key>
 			<string>Resize</string>
+			<key>FontInfo</key>
+			<dict>
+				<key>Font</key>
+				<string>Helvetica</string>
+				<key>Size</key>
+				<real>11</real>
+			</dict>
 			<key>ID</key>
 			<integer>25</integer>
 			<key>Shape</key>
@@ -1144,14 +1195,14 @@ Swift-proxy}</string>
 {\colortbl;\red255\green255\blue255;\red223\green216\blue209;}
 \pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\pardirnatural
 
-\f0\fs18 \cf2 Heat-api\
+\f0\fs22 \cf2 Heat-api\
 Heat-engine\
 Heat-api-cfn}</string>
 			</dict>
 		</dict>
 		<dict>
 			<key>Bounds</key>
-			<string>{{25.333328, 341.33337}, {284, 126.99997}}</string>
+			<string>{{10.971649, 379.98224}, {310.74554, 143.09308}}</string>
 			<key>Class</key>
 			<string>ShapedGraphic</string>
 			<key>ID</key>
@@ -1179,13 +1230,20 @@ Heat-api-cfn}</string>
 		</dict>
 		<dict>
 			<key>Bounds</key>
-			<string>{{462.6665, 246.66489}, {78.000122, 21}}</string>
+			<string>{{655.33331, 184.21906}, {97.057869, 23}}</string>
 			<key>Class</key>
 			<string>ShapedGraphic</string>
 			<key>FitText</key>
 			<string>Vertical</string>
 			<key>Flow</key>
 			<string>Resize</string>
+			<key>FontInfo</key>
+			<dict>
+				<key>Font</key>
+				<string>Helvetica</string>
+				<key>Size</key>
+				<real>11</real>
+			</dict>
 			<key>ID</key>
 			<integer>23</integer>
 			<key>Shape</key>
@@ -1213,18 +1271,21 @@ Heat-api-cfn}</string>
 {\colortbl;\red255\green255\blue255;\red223\green216\blue209;}
 \pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\pardirnatural\qc
 
-\f0\fs18 \cf2 Openvswitch}</string>
+\f0\fs22 \cf2 Openvswitch}</string>
 			</dict>
 		</dict>
 		<dict>
 			<key>Bounds</key>
-			<string>{{462.6665, 218.49646}, {78.000183, 21}}</string>
+			<string>{{666.11322, 227.6955}, {75.49807, 23.661068}}</string>
 			<key>Class</key>
 			<string>ShapedGraphic</string>
-			<key>FitText</key>
-			<string>Vertical</string>
-			<key>Flow</key>
-			<string>Resize</string>
+			<key>FontInfo</key>
+			<dict>
+				<key>Font</key>
+				<string>Helvetica</string>
+				<key>Size</key>
+				<real>11</real>
+			</dict>
 			<key>ID</key>
 			<integer>22</integer>
 			<key>Shape</key>
@@ -1252,18 +1313,25 @@ Heat-api-cfn}</string>
 {\colortbl;\red255\green255\blue255;\red223\green216\blue209;}
 \pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\pardirnatural\qc
 
-\f0\fs18 \cf2 MongoDB}</string>
+\f0\fs22 \cf2 MongoDB}</string>
 			</dict>
 		</dict>
 		<dict>
 			<key>Bounds</key>
-			<string>{{564.00012, 167.33333}, {149.33319, 76}}</string>
+			<string>{{468.79449, 179.33661}, {173.09729, 88}}</string>
 			<key>Class</key>
 			<string>ShapedGraphic</string>
 			<key>FitText</key>
 			<string>Vertical</string>
 			<key>Flow</key>
 			<string>Resize</string>
+			<key>FontInfo</key>
+			<dict>
+				<key>Font</key>
+				<string>Helvetica</string>
+				<key>Size</key>
+				<real>11</real>
+			</dict>
 			<key>ID</key>
 			<integer>21</integer>
 			<key>Shape</key>
@@ -1291,7 +1359,7 @@ Heat-api-cfn}</string>
 {\colortbl;\red255\green255\blue255;\red223\green216\blue209;}
 \pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\pardirnatural\qc
 
-\f0\fs18 \cf2 Ceilometer-alarm-notifier\
+\f0\fs22 \cf2 Ceilometer-alarm-notifier\
 Ceilometer-agent-notif.\
 Ceilometer-alarm-eval.\
 Ceilometer-agent-central\
@@ -1301,13 +1369,20 @@ Ceilometer-api}</string>
 		</dict>
 		<dict>
 			<key>Bounds</key>
-			<string>{{457.99969, 274.83331}, {87.333557, 43}}</string>
+			<string>{{468.79449, 299.91757}, {112.15293, 49}}</string>
 			<key>Class</key>
 			<string>ShapedGraphic</string>
 			<key>FitText</key>
 			<string>Vertical</string>
 			<key>Flow</key>
 			<string>Resize</string>
+			<key>FontInfo</key>
+			<dict>
+				<key>Font</key>
+				<string>Helvetica</string>
+				<key>Size</key>
+				<real>11</real>
+			</dict>
 			<key>ID</key>
 			<integer>19</integer>
 			<key>Shape</key>
@@ -1329,28 +1404,29 @@ Ceilometer-api}</string>
 			</dict>
 			<key>Text</key>
 			<dict>
-				<key>Align</key>
-				<integer>0</integer>
 				<key>Text</key>
 				<string>{\rtf1\ansi\ansicpg1252\cocoartf1347\cocoasubrtf570
 \cocoascreenfonts1{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
 {\colortbl;\red255\green255\blue255;\red223\green216\blue209;}
-\pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\pardirnatural
+\pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\pardirnatural\qc
 
-\f0\fs18 \cf2 Swift-account \
+\f0\fs22 \cf2 Swift-account \
 Swift-container\
 Swift-proxy}</string>
 			</dict>
 		</dict>
 		<dict>
 			<key>Bounds</key>
-			<string>{{564.00012, 247.33333}, {149.33325, 76}}</string>
+			<string>{{597.99994, 276.73746}, {168.66675, 85.630531}}</string>
 			<key>Class</key>
 			<string>ShapedGraphic</string>
-			<key>FitText</key>
-			<string>Vertical</string>
-			<key>Flow</key>
-			<string>Resize</string>
+			<key>FontInfo</key>
+			<dict>
+				<key>Font</key>
+				<string>Helvetica</string>
+				<key>Size</key>
+				<real>11</real>
+			</dict>
 			<key>ID</key>
 			<integer>10</integer>
 			<key>Shape</key>
@@ -1378,7 +1454,7 @@ Swift-proxy}</string>
 {\colortbl;\red255\green255\blue255;\red46\green45\blue43;}
 \pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\pardirnatural\qc
 
-\f0\fs18 \cf2 Neutron-server\
+\f0\fs22 \cf2 Neutron-server\
 Neutron-l3-agent\
 Neutron-dhcp-agent\
 Neutron-metadata-agent\
@@ -1387,7 +1463,7 @@ Neutron-plugin-openvswitch-agent}</string>
 		</dict>
 		<dict>
 			<key>Bounds</key>
-			<string>{{439.33435, 139.99654}, {284, 191.00011}}</string>
+			<string>{{463.96127, 153.13257}, {310.74554, 215.20317}}</string>
 			<key>Class</key>
 			<string>ShapedGraphic</string>
 			<key>ID</key>
@@ -1417,13 +1493,20 @@ Neutron-plugin-openvswitch-agent}</string>
 		</dict>
 		<dict>
 			<key>Bounds</key>
-			<string>{{37.999828, 290.18384}, {68.999992, 32}}</string>
+			<string>{{20.164185, 322.35126}, {85.345734, 36}}</string>
 			<key>Class</key>
 			<string>ShapedGraphic</string>
 			<key>FitText</key>
 			<string>Vertical</string>
 			<key>Flow</key>
 			<string>Resize</string>
+			<key>FontInfo</key>
+			<dict>
+				<key>Font</key>
+				<string>Helvetica</string>
+				<key>Size</key>
+				<real>11</real>
+			</dict>
 			<key>ID</key>
 			<integer>17</integer>
 			<key>Shape</key>
@@ -1451,19 +1534,22 @@ Neutron-plugin-openvswitch-agent}</string>
 {\colortbl;\red255\green255\blue255;\red223\green216\blue209;}
 \pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\pardirnatural\qc
 
-\f0\fs18 \cf2 Ceph-mon\
+\f0\fs22 \cf2 Ceph-mon\
 Ceph-mds}</string>
 			</dict>
 		</dict>
 		<dict>
 			<key>Bounds</key>
-			<string>{{37.999828, 234.50734}, {68.999992, 21}}</string>
+			<string>{{24.830891, 259.61948}, {75.49807, 23.661068}}</string>
 			<key>Class</key>
 			<string>ShapedGraphic</string>
-			<key>FitText</key>
-			<string>Vertical</string>
-			<key>Flow</key>
-			<string>Resize</string>
+			<key>FontInfo</key>
+			<dict>
+				<key>Font</key>
+				<string>Helvetica</string>
+				<key>Size</key>
+				<real>11</real>
+			</dict>
 			<key>ID</key>
 			<integer>16</integer>
 			<key>Shape</key>
@@ -1491,18 +1577,21 @@ Ceph-mds}</string>
 {\colortbl;\red255\green255\blue255;\red223\green216\blue209;}
 \pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\pardirnatural\qc
 
-\f0\fs18 \cf2 MySQL}</string>
+\f0\fs22 \cf2 MySQL}</string>
 			</dict>
 		</dict>
 		<dict>
 			<key>Bounds</key>
-			<string>{{37.999828, 262.34558}, {68.999992, 21}}</string>
+			<string>{{24.830891, 290.98538}, {75.49807, 23.661068}}</string>
 			<key>Class</key>
 			<string>ShapedGraphic</string>
-			<key>FitText</key>
-			<string>Vertical</string>
-			<key>Flow</key>
-			<string>Resize</string>
+			<key>FontInfo</key>
+			<dict>
+				<key>Font</key>
+				<string>Helvetica</string>
+				<key>Size</key>
+				<real>11</real>
+			</dict>
 			<key>ID</key>
 			<integer>15</integer>
 			<key>Shape</key>
@@ -1530,18 +1619,25 @@ Ceph-mds}</string>
 {\colortbl;\red255\green255\blue255;\red223\green216\blue209;}
 \pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\pardirnatural\qc
 
-\f0\fs18 \cf2 RabbitMQ}</string>
+\f0\fs22 \cf2 RabbitMQ}</string>
 			</dict>
 		</dict>
 		<dict>
 			<key>Bounds</key>
-			<string>{{232.49979, 296.83331}, {68.999992, 21}}</string>
+			<string>{{232.5508, 297.44263}, {82.063187, 23}}</string>
 			<key>Class</key>
 			<string>ShapedGraphic</string>
 			<key>FitText</key>
 			<string>Vertical</string>
 			<key>Flow</key>
 			<string>Resize</string>
+			<key>FontInfo</key>
+			<dict>
+				<key>Font</key>
+				<string>Helvetica</string>
+				<key>Size</key>
+				<real>11</real>
+			</dict>
 			<key>ID</key>
 			<integer>13</integer>
 			<key>Shape</key>
@@ -1571,18 +1667,25 @@ Ceph-mds}</string>
 {\colortbl;\red255\green255\blue255;\red223\green216\blue209;}
 \pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\pardirnatural
 
-\f0\fs18 \cf2 Swift-proxy}</string>
+\f0\fs22 \cf2 Swift-proxy}</string>
 			</dict>
 		</dict>
 		<dict>
 			<key>Bounds</key>
-			<string>{{120.41655, 291.33331}, {102.5, 32}}</string>
+			<string>{{130, 322.35126}, {120.54174, 36}}</string>
 			<key>Class</key>
 			<string>ShapedGraphic</string>
 			<key>FitText</key>
 			<string>Vertical</string>
 			<key>Flow</key>
 			<string>Resize</string>
+			<key>FontInfo</key>
+			<dict>
+				<key>Font</key>
+				<string>Helvetica</string>
+				<key>Size</key>
+				<real>11</real>
+			</dict>
 			<key>ID</key>
 			<integer>12</integer>
 			<key>Shape</key>
@@ -1610,19 +1713,26 @@ Ceph-mds}</string>
 {\colortbl;\red255\green255\blue255;\red223\green216\blue209;}
 \pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\pardirnatural\qc
 
-\f0\fs18 \cf2 Cinder-api\
+\f0\fs22 \cf2 Cinder-api\
 Cinder-scheduler}</string>
 			</dict>
 		</dict>
 		<dict>
 			<key>Bounds</key>
-			<string>{{124.49991, 211.49908}, {94.333336, 76}}</string>
+			<string>{{108.28743, 227.6955}, {112.15293, 88}}</string>
 			<key>Class</key>
 			<string>ShapedGraphic</string>
 			<key>FitText</key>
 			<string>Vertical</string>
 			<key>Flow</key>
 			<string>Resize</string>
+			<key>FontInfo</key>
+			<dict>
+				<key>Font</key>
+				<string>Helvetica</string>
+				<key>Size</key>
+				<real>11</real>
+			</dict>
 			<key>ID</key>
 			<integer>11</integer>
 			<key>Shape</key>
@@ -1650,7 +1760,7 @@ Cinder-scheduler}</string>
 {\colortbl;\red255\green255\blue255;\red223\green216\blue209;}
 \pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\pardirnatural\qc
 
-\f0\fs18 \cf2 Nova-api\
+\f0\fs22 \cf2 Nova-api\
 Nova-scheduler\
 Nova-consol.\
 Nova-cert\
@@ -1660,13 +1770,20 @@ Nova-novncp.}</string>
 		</dict>
 		<dict>
 			<key>Bounds</key>
-			<string>{{124.49991, 173.33086}, {94.333336, 32}}</string>
+			<string>{{110.95412, 174.36871}, {103.21716, 49}}</string>
 			<key>Class</key>
 			<string>ShapedGraphic</string>
 			<key>FitText</key>
 			<string>Vertical</string>
 			<key>Flow</key>
 			<string>Resize</string>
+			<key>FontInfo</key>
+			<dict>
+				<key>Font</key>
+				<string>Helvetica</string>
+				<key>Size</key>
+				<real>11</real>
+			</dict>
 			<key>ID</key>
 			<integer>8</integer>
 			<key>Shape</key>
@@ -1694,19 +1811,22 @@ Nova-novncp.}</string>
 {\colortbl;\red255\green255\blue255;\red223\green216\blue209;}
 \pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\pardirnatural\qc
 
-\f0\fs18 \cf2 Glance-api\
+\f0\fs22 \cf2 Glance-api\
 Glance-registry}</string>
 			</dict>
 		</dict>
 		<dict>
 			<key>Bounds</key>
-			<string>{{37.999828, 206.6691}, {68.999992, 21}}</string>
+			<string>{{24.830891, 228.25363}, {75.49807, 23.661068}}</string>
 			<key>Class</key>
 			<string>ShapedGraphic</string>
-			<key>FitText</key>
-			<string>Vertical</string>
-			<key>Flow</key>
-			<string>Resize</string>
+			<key>FontInfo</key>
+			<dict>
+				<key>Font</key>
+				<string>Helvetica</string>
+				<key>Size</key>
+				<real>11</real>
+			</dict>
 			<key>ID</key>
 			<integer>7</integer>
 			<key>Shape</key>
@@ -1734,18 +1854,21 @@ Glance-registry}</string>
 {\colortbl;\red255\green255\blue255;\red223\green216\blue209;}
 \pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\pardirnatural\qc
 
-\f0\fs18 \cf2 Horizon}</string>
+\f0\fs22 \cf2 Horizon}</string>
 			</dict>
 		</dict>
 		<dict>
 			<key>Bounds</key>
-			<string>{{37.999828, 178.83086}, {68.999992, 21}}</string>
+			<string>{{24.830891, 196.88779}, {75.49807, 23.661068}}</string>
 			<key>Class</key>
 			<string>ShapedGraphic</string>
-			<key>FitText</key>
-			<string>Vertical</string>
-			<key>Flow</key>
-			<string>Resize</string>
+			<key>FontInfo</key>
+			<dict>
+				<key>Font</key>
+				<string>Helvetica</string>
+				<key>Size</key>
+				<real>11</real>
+			</dict>
 			<key>ID</key>
 			<integer>6</integer>
 			<key>Shape</key>
@@ -1773,12 +1896,12 @@ Glance-registry}</string>
 {\colortbl;\red255\green255\blue255;\red223\green216\blue209;}
 \pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\pardirnatural\qc
 
-\f0\fs18 \cf2 Keystone}</string>
+\f0\fs22 \cf2 Keystone}</string>
 			</dict>
 		</dict>
 		<dict>
 			<key>Bounds</key>
-			<string>{{25.333302, 139.99654}, {284, 191.00009}}</string>
+			<string>{{10.971619, 153.13255}, {310.74554, 215.20316}}</string>
 			<key>Class</key>
 			<string>ShapedGraphic</string>
 			<key>ID</key>
@@ -1807,7 +1930,7 @@ Glance-registry}</string>
 		</dict>
 		<dict>
 			<key>Bounds</key>
-			<string>{{6.1666565, 7.1667023}, {770.66669, 488.49994}}</string>
+			<string>{{5.865448, 36.333328}, {776.13489, 492.00003}}</string>
 			<key>Class</key>
 			<string>ShapedGraphic</string>
 			<key>ID</key>
@@ -1847,7 +1970,7 @@ Glance-registry}</string>
 		</dict>
 		<dict>
 			<key>Bounds</key>
-			<string>{{305.99988, 178.83086}, {62.500031, 14.996521}}</string>
+			<string>{{318.06976, 196.8878}, {68.385979, 16.896843}}</string>
 			<key>Class</key>
 			<string>ShapedGraphic</string>
 			<key>ID</key>
@@ -1928,7 +2051,7 @@ Glance-registry}</string>
 	<key>MasterSheets</key>
 	<array/>
 	<key>ModificationDate</key>
-	<string>2015-10-27 12:47:26 +0000</string>
+	<string>2015-10-27 13:35:42 +0000</string>
 	<key>Modifier</key>
 	<string>Marco Saletta</string>
 	<key>NotesVisible</key>
@@ -2018,7 +2141,7 @@ Glance-registry}</string>
 		<key>SidebarWidth</key>
 		<integer>120</integer>
 		<key>VisibleRegion</key>
-		<string>{{-56, -3}, {896, 565.33331}}</string>
+		<string>{{-62, -3}, {896, 565.33331}}</string>
 		<key>Zoom</key>
 		<real>1.5</real>
 		<key>ZoomValues</key>
@@ -2026,7 +2149,7 @@ Glance-registry}</string>
 			<array>
 				<string>Area di disegno 1</string>
 				<real>1.5</real>
-				<real>4</real>
+				<real>2</real>
 			</array>
 		</array>
 	</dict>
